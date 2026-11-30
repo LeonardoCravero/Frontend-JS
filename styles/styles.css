@@ -404,11 +404,15 @@ img{
     .formulario .boton {
         width: 100%;
     }
+
+    /* 5. CARRITO */
     .carrito--contenedor {
         grid-template-columns: 1fr;
         padding: 10px 0;
         gap: 15px;
     }
+
+    /* 6. CATALOGO */
     .catalogo {
         grid-template-columns: 1fr;
     }
