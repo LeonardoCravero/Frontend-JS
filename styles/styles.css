@@ -72,7 +72,7 @@ img{
     gap: 30px;
     padding: 20px;
 }
-.oferta, .zapatillas, .remeras {
+.oferta, .calzado, .indumentaria {
     background-color: rgba(15, 23, 42, 0.95);
     border: rgba(255, 255, 255, 0.1) 2px solid;
     border-radius: 10px;
@@ -104,27 +104,70 @@ img{
     font-weight: 600;
 }
 
-/* ZAPATILLAS */
-.zapatillas{
+/* CALZADO */
+.calzado{
     border-top: 3px solid #00e676;
     grid-column: 1;
     display: flex;
     flex-direction: column;
 }
 
-/* REMERAS */
-.remeras{
+/* INDUMENTARIA */
+.indumentaria{
     border-top: 3px solid #00e676;
     grid-column: 2;
     display: flex;
     flex-direction: column;
 }
 
-.zapatillas h3,
-.remeras h3{
+.calzado h3,
+.indumentaria h3{
     font-size: 1.4rem;
     border-bottom: 2px solid #00e676;
     padding-bottom: 5px;
+}
+
+/* CARRITO */
+.carrito {
+    background-color: rgba(15, 23, 42, 0.95);
+    border: rgba(255, 255, 255, 0.1) 2px solid;
+    border-radius: 10px;
+    border-color: #ff8402;
+    padding: 20px;
+    gap: 30px;
+    align-items: center;
+}
+.carrito--contenedor{
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, 1fr);
+    padding : 20px;
+}
+.carrito--resumen{
+    padding : 20px;
+}
+.carrito--botones{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* PESTAÑAS */
+.pestañas{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+/* CATALOGO */
+.catalogo{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 0;
 }
 
 /* CONTENIDO */
@@ -132,13 +175,13 @@ img{
     background-color: rgba(15, 23, 42, 0.7);
     border-radius: 8px;
 }
-.zapatillas .contenido,
-.remeras .contenido{
+.calzado .contenido,
+.indumentaria .contenido{
     width: 60%;
     border: 2px solid rgba(30, 255, 0, 0.766);
 }
-.zapatillas .contenido p:nth-of-type(2),
-.remeras .contenido p:nth-of-type(2){
+.calzado .contenido p:nth-of-type(2),
+.indumentaria .contenido p:nth-of-type(2){
     color: #9aff57;
 }
 .oferta .contenido{
@@ -150,6 +193,14 @@ img{
 }
 .oferta .contenido p:nth-of-type(3){
     color: #9aff57;
+}
+.carrito .contenido{
+    background-color: rgb(162, 0, 41);
+    border: 2px solid rgb(238, 255, 0);
+    padding: 5px;
+}
+.catalogo .contenido{
+    padding: 15px;
 }
 
 /* CONTACTO */
@@ -207,16 +258,75 @@ img{
 .boton{
     width: 50%;
     padding: 5px;
-    background-color: #00fb21;
+    background-color: #008200;
     color: #0f172a;
     border: none;
     border-radius: 6px;
     font-size: 1rem;
     cursor: pointer;
     margin: 10px 0;
+    font-weight: bold;
 }
 .boton:hover {
-    background-color: #008200;
+    background-color: #00fb21;
+}
+.btn--carrito {
+    display: inline-block;
+    width: auto;
+    margin: 0;
+    padding: 5px 10px;
+    background-color: #f62a2a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.btn--carrito:hover {
+    background-color: #e80800;
+}
+.btn--eliminar {
+    padding: 5px;
+    background-color: #f62a2a;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.btn--eliminar:hover{
+    background-color: #ff0000;
+    color: #ffffff;
+}
+.btn--vaciar{
+    padding: 5px;
+    background-color: #8d8d8d;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.btn--vaciar:hover{
+    background-color: #d2d1d1;
+}
+.btn--pestaña{
+    padding: 10px 25px;
+    background-color: rgba(15, 23, 42, 0.85);
+    color: #ffffff;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn--pestaña:hover{
+    border-color: #00e676;
+    color: #00e676;
+}
+.btn--pestaña--activa{
+    background-color: #00e676;
+    color: #0f172a;
+    border-color: #00e676;
 }
 
 /* FOOTER */
@@ -259,15 +369,15 @@ img{
         grid-template-columns: 1fr;
     }
 
-    /* Zapatillas y remeras se acomodan una debajo de la otra en la única columna */
-    .zapatillas,
-    .remeras {
+    /* Calzado y Indumentaria se acomodan una debajo de la otra en la única columna */
+    .calzado,
+    .indumentaria {
         grid-column: 1;
     }
 
     /* En celulares las tarjetas ya no deben quedar al 60%, ocupan el ancho cómodo */
-    .zapatillas .contenido,
-    .remeras .contenido {
+    .calzado .contenido,
+    .indumentaria .contenido {
         width: 100%;
     }
 
@@ -293,5 +403,13 @@ img{
     }
     .formulario .boton {
         width: 100%;
+    }
+    .carrito--contenedor {
+        grid-template-columns: 1fr;
+        padding: 10px 0;
+        gap: 15px;
+    }
+    .catalogo {
+        grid-template-columns: 1fr;
     }
 }

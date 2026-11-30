@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "nombre": "Buzo Deportivo Urban Training",
+    "categoria": "indumentaria",
+    "descripcion": "Buzo térmico con capucha para entrenamiento",
+    "precioOriginal": 39999,
+    "precioOferta": 33999,
+    "oferta": true,
+    "imagen": "img/Buzo-deportivo.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "Nike Air Max 270",
+    "categoria": "calzado",
+    "descripcion": "Calzado premium para running y entrenamiento",
+    "precioOriginal": 129999,
+    "precioOferta": 110499,
+    "oferta": false,
+    "imagen": "img/Nike-Air.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Conjunto Deportivo ProFit",
+    "categoria": "indumentaria",
+    "descripcion": "Remera + short deportivo de secado rápido",
+    "precioOriginal": 49999,
+    "precioOferta": 42499,
+    "oferta": true,
+    "imagen": "img/Conjunto-deportivo.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Adidas Ultraboost Light",
+    "categoria": "calzado",
+    "descripcion": "Máxima amortiguación y retorno de energía",
+    "precioOriginal": 159999,
+    "precioOferta": 135999,
+    "oferta": false,
+    "imagen": "img/Adidas-Ultraboost.webp"
+  },
+  {
+    "id": 5,
+    "nombre": "Puma Velocity Nitro 3",
+    "categoria": "calzado",
+    "descripcion": "Calzado liviano de alto rendimiento",
+    "precioOriginal": 119999,
+    "precioOferta": 101999,
+    "oferta": true,
+    "imagen": "img/Puma-Velocity.webp"
+  },
+  {
+    "id": 6,
+    "nombre": "Nike Dri-FIT Training",
+    "categoria": "indumentaria",
+    "descripcion": "Remera deportiva transpirable de secado veloz",
+    "precioOriginal": 34999,
+    "precioOferta": 29749,
+    "oferta": false,
+    "imagen": "img/Nike-Dri-FIT.webp"
+  },
+  {
+    "id": 7,
+    "nombre": "Adidas Aeroready",
+    "categoria": "indumentaria",
+    "descripcion": "Remera deportiva con tecnología absorbente",
+    "precioOriginal": 32999,
+    "precioOferta": 28049,
+    "oferta": false,
+    "imagen": "img/Adidas-Aeroready.avif"
+  },
+  {
+    "id": 8,
+    "nombre": "Puma Active Training",
+    "categoria": "indumentaria",
+    "descripcion": "Remera deportiva liviana de corte clásico",
+    "precioOriginal": 29999,
+    "precioOferta": 25499,
+    "oferta": false,
+    "imagen": "img/Puma-Active.webp"
+  },
+  {
+    "id": 9,
+    "nombre": "Pantalón Jogger Performance",
+    "categoria": "indumentaria",
+    "descripcion": "Jogger deportivo con bolsillos reforzados",
+    "precioOriginal": 34999,
+    "precioOferta": 29749,
+    "oferta": true,
+    "imagen": "img/Jogger-deportivo.webp"
+  },
+  {
+    "id": 10,
+    "nombre": "Nike Pegasus 40",
+    "categoria": "calzado",
+    "descripcion": "Clásico calzado para corredores diarios",
+    "precioOriginal": 139999,
+    "precioOferta": 118999,
+    "oferta": true,
+    "imagen": "img/Nike-Pegasus-40.webp"
+  },
+  {
+    "id": 11,
+    "nombre": "Adidas Adizero Boston 12",
+    "categoria": "calzado",
+    "descripcion": "Zapatillas de media y larga distancia",
+    "precioOriginal": 149999,
+    "precioOferta": 127499,
+    "oferta": true,
+    "imagen": "img/Adidas-Adizero.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "Puma Deviate Nitro Elite",
+    "categoria": "calzado",
+    "descripcion": "Placa de carbono para máxima propulsión",
+    "precioOriginal": 169999,
+    "precioOferta": 144499,
+    "oferta": false,
+    "imagen": "img/Puma-Deviate.avif"
+  },
+  {
+    "id": 13,
+    "nombre": "Nike Revolution 6",
+    "categoria": "calzado",
+    "descripcion": "Diseño simple y cómodo para principiantes",
+    "precioOriginal": 89999,
+    "precioOferta": 76499,
+    "oferta": false,
+    "imagen": "img/Nike-Revolution.jpg"
+  },
+  {
+    "id": 14,
+    "nombre": "Adidas Runfalcon 3.0",
+    "categoria": "calzado",
+    "descripcion": "Comodidad duradera para tus caminatas diarias",
+    "precioOriginal": 84999,
+    "precioOferta": 72249,
+    "oferta": false,
+    "imagen": "img/Adidas-Runfalcon.jpg"
+  },
+  {
+    "id": 15,
+    "nombre": "Puma Transport Modern",
+    "categoria": "calzado",
+    "descripcion": "Estilo urbano con suela de goma antideslizante",
+    "precioOriginal": 79999,
+    "precioOferta": 67999,
+    "oferta": false,
+    "imagen": "img/Puma-Transport.jpg"
+  },
+  {
+    "id": 16,
+    "nombre": "Nike Downshifter 12",
+    "categoria": "calzado",
+    "descripcion": "Sujeción estable y pisada flexible",
+    "precioOriginal": 94999,
+    "precioOferta": 80749,
+    "oferta": false,
+    "imagen": "img/Nike-Downshifter.jpg"
+  },
+  {
+    "id": 17,
+    "nombre": "Adidas Galaxy 6",
+    "categoria": "calzado",
+    "descripcion": "Mediasuela Cloudfoam para pasos suaves",
+    "precioOriginal": 87999,
+    "precioOferta": 74799,
+    "oferta": false,
+    "imagen": "img/Adidas-Galaxy.jpg"
+  },
+  {
+    "id": 18,
+    "nombre": "Puma Scorch Runner",
+    "categoria": "calzado",
+    "descripcion": "Plantilla SoftFoam+ para confort instantáneo",
+    "precioOriginal": 82999,
+    "precioOferta": 70549,
+    "oferta": false,
+    "imagen": "img/Puma-Scorch.jpg"
+  },
+  {
+    "id": 19,
+    "nombre": "Nike Zoom Fly 5",
+    "categoria": "calzado",
+    "descripcion": "Durabilidad para tus entrenamientos intensos",
+    "precioOriginal": 145999,
+    "precioOferta": 124099,
+    "oferta": false,
+    "imagen": "img/Nike-ZoomFly.jpg"
+  },
+  {
+    "id": 20,
+    "nombre": "Adidas Duramo Speed",
+    "categoria": "calzado",
+    "descripcion": "Empeine de malla transpirable y suela Adiwear",
+    "precioOriginal": 99999,
+    "precioOferta": 84999,
+    "oferta": false,
+    "imagen": "img/Adidas-Duramo.webp"
+  },
+  {
+    "id": 21,
+    "nombre": "Puma Electrify Nitro 3",
+    "categoria": "calzado",
+    "descripcion": "Combinación perfecta de ligereza y agarre",
+    "precioOriginal": 109999,
+    "precioOferta": 93499,
+    "oferta": false,
+    "imagen": "img/Puma-Electrify.jpg"
+  },
+  {
+    "id": 22,
+    "nombre": "Campera Deportiva Windbreaker",
+    "categoria": "indumentaria",
+    "descripcion": "Rompeviento repelente al agua con cierre frontal",
+    "precioOriginal": 46999,
+    "precioOferta": 39949,
+    "oferta": false,
+    "imagen": "img/Campera-Windbreaker.webp"
+  },
+  {
+    "id": 23,
+    "nombre": "Short Deportivo 2 en 1 Pro",
+    "categoria": "indumentaria",
+    "descripcion": "Short liviano con calza compresora interior",
+    "precioOriginal": 26999,
+    "precioOferta": 22949,
+    "oferta": false,
+    "imagen": "img/Short-Pro.avif"
+  },
+  {
+    "id": 24,
+    "nombre": "Buzo Canguro Fleece Classic",
+    "categoria": "indumentaria",
+    "descripcion": "Frisa de algodón abrigada con bolsillo canguro",
+    "precioOriginal": 41999,
+    "precioOferta": 35699,
+    "oferta": false,
+    "imagen": "img/Buzo-Fleece.webp"
+  },
+  {
+    "id": 25,
+    "nombre": "Calza Térmica Running Fit",
+    "categoria": "indumentaria",
+    "descripcion": "Compresión muscular y regulación térmica",
+    "precioOriginal": 31999,
+    "precioOferta": 27199,
+    "oferta": false,
+    "imagen": "img/Calza-Térmica.jpg"
+  },
+  {
+    "id": 26,
+    "nombre": "Remera Nike Pro Compression",
+    "categoria": "indumentaria",
+    "descripcion": "Ajuste ceñido para máximo soporte atlético",
+    "precioOriginal": 35999,
+    "precioOferta": 30599,
+    "oferta": false,
+    "imagen": "img/Nike-Pro-Compression.jpg"
+  },
+  {
+    "id": 27,
+    "nombre": "Musculosa Adidas Techfit",
+    "categoria": "indumentaria",
+    "descripcion": "Corte ergonómico con espalda deportiva",
+    "precioOriginal": 27999,
+    "precioOferta": 23799,
+    "oferta": false,
+    "imagen": "img/Adidas-Techfit.webp"
+  },
+  {
+    "id": 28,
+    "nombre": "Remera Puma Graphic Train",
+    "categoria": "indumentaria",
+    "descripcion": "Tejido liviano con estampado moderno",
+    "precioOriginal": 28999,
+    "precioOferta": 24649,
+    "oferta": false,
+    "imagen": "img/Puma-Graphic.png"
+  },
+  {
+    "id": 29,
+    "nombre": "Campera Rompeviento Ultralight",
+    "categoria": "indumentaria",
+    "descripcion": "Prenda plegable ultra liviana para trail",
+    "precioOriginal": 48999,
+    "precioOferta": 41649,
+    "oferta": false,
+    "imagen": "img/Campera-Ultralight.jpg"
+  },
+  {
+    "id": 30,
+    "nombre": "Pantalón Deportivo Cargo Fit",
+    "categoria": "indumentaria",
+    "descripcion": "Bolsillos utilitarios con puño elastizado",
+    "precioOriginal": 36999,
+    "precioOferta": 31449,
+    "oferta": false,
+    "imagen": "img/Pantalón-Cargo.webp"
+  }
+]

@@ -6,16 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sports Shop</title>
     <link rel="stylesheet" href="../styles/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 
 <body>
-    <header class ="header">
+    <header class ="navegacion">
         <h1>Sports Shop</h1>
         <nav>
             <ul>
                 <li><a href="../index.html">Home</a></li>
-                <li><a href="../index.html">Productos</a></li>
-                <li><a href="../pages/contactos.html">Contacto</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="contactos.html">Contacto</a></li>
+                <li><a class="boton btn--carrito" href="./carrito.html">🛒 <span id="contador"></span></a></li>
             </ul>
         </nav>
     </header>
@@ -23,7 +25,7 @@
         <h2>Formulario de Contacto</h2>
         <h3>¡Contactanos si tenes alguna pregunta o quja!</h3>
         <p>Por favor, completa el siguiente formulario con tu duda o queja y nos pondremos en contacto contigo lo antes posible.</p>
-        <form class="formulario" action="https://formspree.io/f/xzededvn" method="post">
+        <form id="formulario" class="formulario" action="https://formspree.io/f/xzededvn" method="post">
             <label>Nombre: 
                 <input type="text" name="nombre" required>
             </label>
@@ -42,5 +44,6 @@
     <footer class="footer">
         <p>&copy; 2026 Sports Shop. Todos los derechos reservados.</p>
     </footer>
+    <script src="../js/contacto.js" type="module"></script>
 </body>
 </html>

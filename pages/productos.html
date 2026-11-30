@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Shop</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <header class="navegacion">
+        <h1>Sports Shop</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="./contactos.html">Contacto</a></li>
+                <li><a class="boton btn--carrito" href="./carrito.html">🛒 <span id="contador"></span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main">
+        <h2>Catálogo Completo</h2>
+        <p>Selecciona una categoría para ver todos los artículos</p>
+
+        <div class="pestañas">
+            <button id="btn-ofertas" class="btn--pestaña btn--pestaña--activa">Ofertas</button>
+            <button id="btn-calzado" class="btn--pestaña">Calzado</button>
+            <button id="btn-indumen" class="btn--pestaña">Indumentaria</button>
+        </div>
+
+        <div id="catalogo" class="catalogo">
+
+        </div>
+
+    </main>
+    <section class="contacto">
+        <h3>Contactanos</h3>
+        <p>¿Tienes alguna pregunta? ¡Estamos aquí para ayudarte!</p>
+        <p>Email: info@sportsshop.com</p>
+        <p>Teléfono: +54 11 1234-5678</p>
+        <p>O puedes mandarnos tu consulta a traves de nuestro -> <a href="contactos.html">formulario</a></p>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2026 Sports Shop. Todos los derechos reservados.</p>
+    </footer>
+    <script src="../js/productos.js" type="module"></script>
+</body>
+</html>
